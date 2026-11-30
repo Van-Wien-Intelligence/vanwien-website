@@ -1,14 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Van Wien Intelligence">
-  <rect x="4" y="4" width="56" height="56" rx="15" fill="none" stroke="#13254A" stroke-width="3.5"/>
-  <g stroke="#1F9E8F" stroke-width="3.4" stroke-linecap="round">
-    <line x1="13" y1="31" x2="26" y2="47"/>
-    <line x1="26" y1="47" x2="51" y2="15"/>
-  </g>
-  <g fill="#1F9E8F">
-    <circle cx="13" cy="31" r="4.6"/>
-    <circle cx="26" cy="47" r="4.6"/>
-    <circle cx="51" cy="15" r="4.6"/>
-    <circle cx="19.5" cy="39" r="3.6"/>
-    <circle cx="38.5" cy="31" r="3.6"/>
-  </g>
+  <!-- Logo D1, for light backgrounds: navy seal, deep verdigris check -->
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="none" stroke="#121D33" stroke-width="3.5"/>
+  <g stroke="#3E8577" stroke-width="3.4" stroke-linecap="round"><line x1="13" y1="31" x2="26" y2="47"/><line x1="26" y1="47" x2="51" y2="15"/></g>
+  <g fill="#3E8577"><circle cx="13" cy="31" r="4.6"/><circle cx="26" cy="47" r="4.6"/><circle cx="51" cy="15" r="4.6"/><circle cx="19.5" cy="39" r="3.6"/><circle cx="38.5" cy="31" r="3.6"/></g>
 </svg>
