@@ -4,8 +4,6 @@ Reputation risk management.
 
 Your reputation depends on who you do business with. We give you facts and context on every partner, tailored to your risk appetite. Each one comes back Act, Review or Clear, with a source for every flag and an expert behind every Act.
 
-Compliance experts in Vienna · AI engineering in the Netherlands.
-
 Contact: hello@vanwien.com · Website: https://vanwien.com/
 
 ## Example result

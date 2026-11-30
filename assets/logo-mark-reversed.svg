@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Van Wien Intelligence">
-  <!-- Logo for ink (navy) backgrounds: a thin mint outline lifts the tile off the page. -->
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#233B6E"/>
-  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" fill="none" stroke="#5EC4AE" stroke-opacity=".35" stroke-width="1.5"/>
-  <path d="M13 31L26 47L51 15" fill="none" stroke="#5EC4AE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#5EC4AE"><circle cx="13" cy="31" r="5"/><circle cx="26" cy="47" r="5.4"/><circle cx="51" cy="15" r="5"/><circle cx="19.5" cy="39" r="3.8"/><circle cx="38.5" cy="31" r="3.8"/></g>
+  <!-- Logo D1, for navy backgrounds: bone seal, verdigris check -->
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="none" stroke="#E9E4DA" stroke-width="3.5"/>
+  <g stroke="#5FA898" stroke-width="3.4" stroke-linecap="round"><line x1="13" y1="31" x2="26" y2="47"/><line x1="26" y1="47" x2="51" y2="15"/></g>
+  <g fill="#5FA898"><circle cx="13" cy="31" r="4.6"/><circle cx="26" cy="47" r="4.6"/><circle cx="51" cy="15" r="4.6"/><circle cx="19.5" cy="39" r="3.6"/><circle cx="38.5" cy="31" r="3.6"/></g>
 </svg>

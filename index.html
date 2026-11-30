@@ -6,7 +6,7 @@
   <title>Van Wien Intelligence | Know, understand and minimise your risk</title>
   <meta name="description" content="Reputation risk management for companies that work through partners. Facts and context on every partner, tailored to your risk appetite: each one comes back Act, Review or Clear, with a source for every flag and a trade compliance expert behind every Act.">
   <link rel="canonical" href="https://vanwien.com/">
-  <meta name="theme-color" content="#141F3D">
+  <meta name="theme-color" content="#0B1220">
   <meta name="color-scheme" content="dark">
 
   <meta property="og:type" content="website">
@@ -22,7 +22,7 @@
   <link rel="help" type="text/plain" href="/llms.txt" title="llms.txt">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
 
@@ -86,13 +86,13 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- Logo: the linked check on an ink tile, as in the deck -->
+<!-- Logo D1: the linked check in a seal. Colours are set by the parent through --seal and --chk. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <symbol id="mark" viewBox="0 0 64 64">
-      <rect x="2" y="2" width="60" height="60" rx="14" fill="#233B6E"/>
-      <path d="M13 31L26 47L51 15" fill="none" stroke="#5EC4AE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <g fill="#5EC4AE"><circle cx="13" cy="31" r="5"/><circle cx="26" cy="47" r="5.4"/><circle cx="51" cy="15" r="5"/><circle cx="19.5" cy="39" r="3.8"/><circle cx="38.5" cy="31" r="3.8"/></g>
+      <rect x="4" y="4" width="56" height="56" rx="15" fill="none" stroke="var(--seal, #E9E4DA)" stroke-width="3.5"/>
+      <g stroke="var(--chk, #5FA898)" stroke-width="3.4" stroke-linecap="round"><line x1="13" y1="31" x2="26" y2="47"/><line x1="26" y1="47" x2="51" y2="15"/></g>
+      <g fill="var(--chk, #5FA898)"><circle cx="13" cy="31" r="4.6"/><circle cx="26" cy="47" r="4.6"/><circle cx="51" cy="15" r="4.6"/><circle cx="19.5" cy="39" r="3.6"/><circle cx="38.5" cy="31" r="3.6"/></g>
     </symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3.5L22 20.5H2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.5" r="1.2" fill="currentColor"/></symbol>
@@ -111,7 +111,7 @@
       <a href="#how">How it works</a>
       <a href="#why">Why Van Wien</a>
       <a href="/about/">About us</a>
-      <a class="btn btn-mint" href="#contact">Test us on 10 partners</a>
+      <a class="btn btn-brass" href="#contact">Test us on 10 partners</a>
     </nav>
   </div>
 </header>
@@ -120,7 +120,7 @@
 
   <!-- 1. Hero -->
   <section class="hero" aria-labelledby="hero-title">
-    <canvas class="constellation" aria-hidden="true"></canvas>
+    <canvas class="smoke" data-smoke="warm" data-w="220" data-h="120" aria-hidden="true"></canvas>
     <div class="wrap">
       <div>
         <p class="eyebrow">Reputation risk management</p>
@@ -130,12 +130,8 @@
           <strong>Each one comes back Act, Review or Clear, with a source for every flag and an expert behind every Act.</strong>
         </p>
         <div class="ctas">
-          <a class="btn btn-mint" href="#contact">Test us on 10 of your partners <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-brass" href="#contact">Test us on 10 of your partners <span class="arrow" aria-hidden="true">→</span></a>
           <a class="btn btn-line" href="#henk">Meet Henk <span class="arrow" aria-hidden="true">↓</span></a>
-        </div>
-        <div class="by">
-          <span>Compliance experts in Vienna</span>
-          <span>AI engineering in the Netherlands</span>
         </div>
       </div>
 
@@ -158,8 +154,10 @@
     </div>
   </section>
 
+  <div class="oak-strip" aria-hidden="true"><canvas data-oak="2.2"></canvas></div>
+
   <!-- 2. Meet Henk -->
-  <section class="on-paper" id="henk" aria-labelledby="henk-title">
+  <section class="on-bone" id="henk" aria-labelledby="henk-title">
     <div class="wrap story-grid">
       <div>
         <p class="eyebrow">An example</p>
@@ -182,7 +180,7 @@
   </section>
 
   <!-- 3. Henk digs deeper -->
-  <section class="on-blush" id="deeper" aria-labelledby="deeper-title">
+  <section class="on-bone-2" id="deeper" aria-labelledby="deeper-title">
     <div class="wrap story-grid">
       <div>
         <h2 id="deeper-title">Henk digs deeper.</h2>
@@ -205,7 +203,7 @@
   </section>
 
   <!-- 4. With Van Wien -->
-  <section class="with-vw" id="how" aria-labelledby="how-title">
+  <section class="with-vw on-navy" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="story-grid">
         <div>
@@ -225,8 +223,10 @@
     </div>
   </section>
 
+  <div class="oak-strip" aria-hidden="true"><canvas data-oak="5.7"></canvas></div>
+
   <!-- 5. Positioning -->
-  <section class="on-deep" id="why" aria-labelledby="why-title">
+  <section id="why" aria-labelledby="why-title">
     <div class="wrap">
       <div class="section-head solo reveal">
         <p class="eyebrow">Why Van Wien</p>
@@ -257,7 +257,7 @@
   </section>
 
   <!-- 6. What we check -->
-  <section class="on-paper" id="check" aria-labelledby="check-title">
+  <section class="on-bone" id="check" aria-labelledby="check-title">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">What we check</p>
@@ -327,8 +327,10 @@
     </div>
   </section>
 
+  <div class="oak-strip" aria-hidden="true"><canvas data-oak="9.1"></canvas></div>
+
   <!-- 8. Team strip -->
-  <section class="on-paper teamstrip" aria-labelledby="team-title">
+  <section class="on-bone teamstrip" aria-labelledby="team-title">
     <div class="wrap">
       <h2 id="team-title" class="reveal">Trade compliance experts in Vienna. <em>An AI engineering team in the Netherlands.</em></h2>
       <a class="btn btn-line reveal" href="/about/">Meet the team <span class="arrow" aria-hidden="true">→</span></a>
@@ -336,7 +338,7 @@
   </section>
 
   <!-- FAQ -->
-  <section class="faq" id="faq" aria-labelledby="faq-title">
+  <section class="faq on-navy" id="faq" aria-labelledby="faq-title">
     <div class="wrap grid">
       <div class="section-head reveal">
         <p class="eyebrow">Questions</p>
@@ -364,14 +366,15 @@
   </section>
 
   <!-- 9. Contact -->
-  <section class="cta on-mint" id="contact" aria-labelledby="contact-title">
+  <section class="cta" id="contact" aria-labelledby="contact-title">
+    <canvas class="smoke" data-smoke="cool" data-w="200" data-h="110" aria-hidden="true"></canvas>
     <div class="wrap">
       <div class="reveal">
         <p class="eyebrow">Start with a benchmark</p>
-        <h2 id="contact-title">See it on your own partners.</h2>
+        <h2 id="contact-title">See it on <em>your own partners.</em></h2>
         <p>Send us 10 names. We'll run them and show you what we find, next to what your current checks found.</p>
         <div class="actions">
-          <a class="btn btn-ink" href="mailto:hello@vanwien.com?subject=Benchmark%20request">Test us on 10 of your partners <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-brass" href="mailto:hello@vanwien.com?subject=Benchmark%20request">Test us on 10 of your partners <span class="arrow" aria-hidden="true">→</span></a>
           <span class="mail">or write to <a href="mailto:hello@vanwien.com">hello@vanwien.com</a></span>
         </div>
       </div>
@@ -385,6 +388,7 @@
   </section>
 </main>
 
+<div class="oak-strip" aria-hidden="true"><canvas data-oak="3.3"></canvas></div>
 <footer class="site-footer">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Van Wien Intelligence, back to top">

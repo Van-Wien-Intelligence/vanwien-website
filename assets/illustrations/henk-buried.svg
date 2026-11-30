@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" fill="none" stroke="#141F3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" fill="none" stroke="#121D33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
   <!-- Henk at his desk, buried in partner checks: stacks of paper, a clock, money, a warning on the screen. -->
   <defs>
-    <pattern id="pages" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#FFFFFF" stroke="none"/><path d="M0 7.4H8" stroke="#141F3D" stroke-width="1.6"/></pattern>
-    <g id="note"><rect x="-17" y="-9" width="34" height="18" rx="2" fill="#E8B44B"/><circle r="4" fill="#E8B44B"/></g>
-    <g id="sheet"><rect x="-15" y="-19" width="30" height="38" rx="2" fill="#FFFFFF"/><path d="M-8 -9h16M-8 -2h16M-8 5h10" stroke="#A9B0BF" stroke-width="2"/></g>
+    <pattern id="pages" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#F4F0E8" stroke="none"/><path d="M0 7.4H8" stroke="#121D33" stroke-width="1.6"/></pattern>
+    <g id="note"><rect x="-17" y="-9" width="34" height="18" rx="2" fill="#B88A5A"/><circle r="4" fill="#B88A5A"/></g>
+    <g id="sheet"><rect x="-15" y="-19" width="30" height="38" rx="2" fill="#F4F0E8"/><path d="M-8 -9h16M-8 -2h16M-8 5h10" stroke="#A39C90" stroke-width="2"/></g>
   </defs>
 
   <path d="M24 322H456"/>
@@ -16,7 +16,7 @@
   <rect x="340" y="124" width="60" height="17" rx="3" fill="url(#pages)"/>
 
   <!-- clock -->
-  <circle cx="284" cy="54" r="28" fill="#FFFFFF"/>
+  <circle cx="284" cy="54" r="28" fill="#F4F0E8"/>
   <path d="M284 54V36M284 54L298 62"/>
 
   <!-- floating money and papers -->
@@ -27,30 +27,30 @@
   <use href="#sheet" transform="translate(446 154) rotate(22)"/>
 
   <!-- warning behind the screen, then the laptop -->
-  <path d="M320 104L346 150H294Z" fill="#E8836B"/>
-  <path d="M320 117V132" stroke="#FFFFFF"/>
-  <circle cx="320" cy="140" r="1.6" fill="#FFFFFF" stroke="#FFFFFF"/>
-  <rect x="284" y="136" width="72" height="48" rx="4" fill="#DDF2ED"/>
-  <path d="M296 152h42M296 162h30" stroke="#5EC4AE" stroke-width="2.4"/>
+  <path d="M320 104L346 150H294Z" fill="#C2554A"/>
+  <path d="M320 117V132" stroke="#F4F0E8"/>
+  <circle cx="320" cy="140" r="1.6" fill="#F4F0E8" stroke="#F4F0E8"/>
+  <rect x="284" y="136" width="72" height="48" rx="4" fill="#D3E3DC"/>
+  <path d="M296 152h42M296 162h30" stroke="#5FA898" stroke-width="2.4"/>
   <path d="M276 188H364"/>
 
   <!-- money on the desk -->
-  <rect x="172" y="166" width="40" height="11" rx="2" fill="#E8B44B"/>
-  <rect x="176" y="177" width="40" height="11" rx="2" fill="#E8B44B"/>
+  <rect x="172" y="166" width="40" height="11" rx="2" fill="#B88A5A"/>
+  <rect x="176" y="177" width="40" height="11" rx="2" fill="#B88A5A"/>
 
   <!-- Henk -->
   <path d="M240 134V190"/>
   <path d="M240 152L212 146L218 116"/>
   <path d="M240 152L264 170L284 178"/>
-  <circle cx="240" cy="110" r="24" fill="#FFFFFF"/>
-  <circle cx="232" cy="105" r="2" fill="#141F3D"/>
-  <circle cx="248" cy="105" r="2" fill="#141F3D"/>
+  <circle cx="240" cy="110" r="24" fill="#F4F0E8"/>
+  <circle cx="232" cy="105" r="2" fill="#121D33"/>
+  <circle cx="248" cy="105" r="2" fill="#121D33"/>
   <path d="M231 122Q240 115 249 122"/>
-  <path d="M204 78q-5 8 0 11q5-3 0-11z" fill="#5EC4AE" stroke="none"/>
-  <path d="M274 82q-5 8 0 11q5-3 0-11z" fill="#5EC4AE" stroke="none"/>
+  <path d="M204 78q-5 8 0 11q5-3 0-11z" fill="#5FA898" stroke="none"/>
+  <path d="M274 82q-5 8 0 11q5-3 0-11z" fill="#5FA898" stroke="none"/>
 
   <!-- desk and stool -->
-  <rect x="70" y="190" width="340" height="11" rx="2" fill="#141F3D"/>
+  <rect x="70" y="190" width="340" height="11" rx="2" fill="#121D33"/>
   <path d="M96 201V322M384 201V322"/>
   <path d="M240 201V262M214 262H266M240 262V322M222 322H258"/>
 </svg>
