@@ -167,9 +167,8 @@ section { padding-block: clamp(80px, 11vw, 128px); position: relative; }
 .hero .lede { margin-top: 26px; font-size: clamp(17.5px, 1.6vw, 20px); color: var(--muted); max-width: 50ch; }
 .hero .lede strong { color: var(--fg); font-weight: 600; }
 .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-.hero .by { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.hero .by { margin-top: 30px; display: flex; flex-direction: column; gap: 4px; }
 .hero .by span { font-size: 12.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-.hero .by span + span::before { content: "·"; margin-right: 12px; }
 
 /* Product panel (light card, as in the deck) */
 .panel { margin: 0; background: #FAFAF7; color: var(--on-paper); border-radius: var(--r); overflow: hidden; border: 2px solid var(--ink-deep); font-size: 15px; }
@@ -387,8 +386,6 @@ section { padding-block: clamp(80px, 11vw, 128px); position: relative; }
   .options li { grid-template-columns: 1fr; gap: 4px; }
   .site-footer .meta { text-align: left; }
   .hero .ctas .btn { flex: 1 1 auto; justify-content: center; }
-  .hero .by { flex-direction: column; }
-  .hero .by span + span::before { content: none; }
   .panel li { padding: 10px; gap: 10px; }
   .team { grid-template-columns: 1fr; }
   .member.lead { grid-template-columns: 1fr; row-gap: 16px; }
