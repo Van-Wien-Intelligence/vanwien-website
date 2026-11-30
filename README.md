@@ -16,7 +16,8 @@ The website of Van Wien Intelligence. Plain static HTML and CSS with no build st
 | `assets/logo-mark.svg`, `assets/logo-mark-reversed.svg`, `favicon.svg` | Logo D1 (linked check), for light and navy backgrounds |
 | `llms.txt`, `index.md`, `about/index.md` | Plain-text versions for AI assistants. **Update these when the page copy changes.** |
 | `robots.txt`, `sitemap.xml` | Search and AI crawler access |
-| `CNAME` | Tells GitHub Pages the custom domain is `vanwien.com` |
+| `CNAME` | Records the custom domain `vanwien.com` (GitHub Actions deploys take the domain from Settings → Pages) |
+| `.github/workflows/static.yml` | Deploys the site files to GitHub Pages on every push to `main` |
 
 ## Preview locally
 
@@ -44,7 +45,7 @@ nix shell nixpkgs#python3 -c python3 -m http.server 8000
    | CNAME | `www` | `van-wien-intelligence.github.io` |
 
    Remove any other A/AAAA records and any "parking" or URL-forwarding on `@`. **Leave the MX records alone**, or hello@vanwien.com stops receiving mail.
-4. **Turn on Pages**: repository → Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`. Custom domain: `vanwien.com`.
+4. **Turn on Pages**: repository → Settings → Pages → Source: *GitHub Actions*. Custom domain: `vanwien.com`. Every push to `main` then runs `.github/workflows/static.yml`, which publishes only the site files (not this README or the Nix files). If you add a new top-level site file, add it to the `cp` line in that workflow.
 5. **HTTPS**: once the DNS check shows green, tick *Enforce HTTPS*. The certificate can take up to 24 hours.
 
 Check DNS with `dig vanwien.com +short` (should list the four 185.199.x.153 addresses) and `dig www.vanwien.com +short`.
