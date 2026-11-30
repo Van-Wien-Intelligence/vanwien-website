@@ -6,7 +6,7 @@ Trade compliance experts in Vienna and an AI engineering team in the Netherlands
 
 Every company can check every partner, not just the biggest.
 
-Your reputation depends on who you do business with. Yet a proper background check costs about €1,000 and a working day, so most companies only check their biggest partners. Our platform runs OSINT, adverse media and ownership checks on every name. Our trade compliance experts set the method and review every red.
+Your reputation depends on who you do business with. Yet a proper background check costs about €1,000 and a working day, so most companies only check their biggest partners. Our platform runs OSINT, adverse media and ownership checks on every name, and gives facts and context tailored to your risk appetite. Every partner comes back Act, Review or Clear. Our trade compliance experts set the method and review every Act.
 
 *Wien* is the German name for Vienna, where our compliance work is rooted.
 

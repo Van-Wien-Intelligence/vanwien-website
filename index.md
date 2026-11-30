@@ -1,8 +1,8 @@
-# Van Wien Intelligence: know who's behind the name
+# Van Wien Intelligence: know, understand and minimise your risk
 
 Reputation risk management.
 
-Your reputation depends on who you do business with. We help you know, understand and minimise that risk, with open-source intelligence (OSINT: public sources like news and registries), adverse media and ownership checks on every partner. Each name comes back green, yellow or red, with a source for every flag and an expert behind every red.
+Your reputation depends on who you do business with. We give you facts and context on every partner, tailored to your risk appetite. Each one comes back Act, Review or Clear, with a source for every flag and an expert behind every Act.
 
 Compliance experts in Vienna · AI engineering in the Netherlands.
 
@@ -12,21 +12,58 @@ Contact: hello@vanwien.com · Website: https://vanwien.com/
 
 | Partner | Result | Why |
 |---|---|---|
-| Distributor, Chile | Green | Nothing found in press, lists or registries |
-| Sales agent, UAE | Yellow | Director linked to a local official |
-| Dealer, Western Balkans | Red | On no list, but its owner is in the news |
+| Istanbul dealer | Act | Owner traces to a sanctioned firm · 3 sources · expert reviewed |
+| Dubai distributor | Review | |
+| Linz supplier | Clear | |
+| Rotterdam dealer | Clear | |
+| Ostrava supplier | Clear | |
 
-Why the dealer is red: 3 local-language articles link the owner to sanctions evasion. No match on the name in the lists. 3 sources, ranked by reliability. Expert reviewed. (Illustrative example.)
+(Illustrative example.)
 
-## The problem: one bad partner can cost you your name
+## Meet Henk (an example)
 
-Sanctions lists only check the name. The damage comes from what sits behind it: who owns the partner, who they're connected to, and what the local press says about them. A proper background check done by hand costs about €1,000 and one working day of an analyst's time per partner. So most companies only check their biggest partners.
+Export control · 1,000 partners.
 
-## How it works: know, understand and minimise your risk
+Henk runs export control for an industrial company that sells through dealers, agents and suppliers abroad. His screening tool checks each name against the sanctions lists. The Istanbul dealer passes: Clear.
 
-1. **Know who's behind every name.** Upload your partner list. The platform builds a web of the people and companies behind each name, traces who really owns them, and investigates each one in open sources, in the local language.
-2. **Understand the risk.** Every name comes back green, yellow or red against your risk appetite. Open any flag to see its source and why it matters. A trade compliance expert reviews every red.
-3. **Minimise it.** Decide who to sign, question or drop before a problem reaches your name. Export a file that holds up with an auditor, a bank or a regulator.
+His options:
+
+1. **Screening only:** the risk stays unseen.
+2. **Investigate himself:** hours of work for each partner.
+3. **Consultant:** about €1,000 for each partner.
+
+## Henk digs deeper
+
+A consultant's report (about €1,000 and a working day) turns the Istanbul dealer from Clear to high risk:
+
+- Founded March 2022, as sanctions came in.
+- Owner traces to a sanctioned firm.
+- Owner linked to a re-export case.
+
+Now do that for 1,000 partners. The risk you accept is the risk you can't see. Sanctions lists check the name; the risk sits behind it. (Illustrative example.)
+
+## Henk, with Van Wien Intelligence: see where the risk lies
+
+Facts and context for every partner, not just the biggest few, tailored to your risk appetite. Faster. Cheaper. Henk sees at a glance who to act on, who to review and who is clear.
+
+1. **Know.** Upload your partner list. The platform builds a web of the people and companies behind each name, traces who really owns them, and investigates each one in open sources, in the local language.
+2. **Understand.** Every partner comes back Act, Review or Clear against your risk appetite. Open any flag to see its source and why it matters. A trade compliance expert reviews every Act.
+3. **Minimise.** Decide who to sign, question or drop before a problem reaches your name. Export a file that holds up with an auditor, a bank or a regulator.
+
+## Why Van Wien: consultant-level context at screening-level cost
+
+| Option | Depth of context | Cost and time per partner |
+|---|---|---|
+| Screening databases | Shallow | Fast, cheap |
+| In-house research | Varies | Slow, doesn't scale |
+| Consultants | Deep | Slow, €1,000+ |
+| Van Wien | Deep | Fast, low cost |
+
+Our edge:
+
+- **Beyond the name.** Ownership, media, network and timing, not just a list match.
+- **Built to scale.** Every partner, not just a few. Priced per name, not a bank-sized licence.
+- **Tailored risk.** Evidence-backed, auditable output. A source for every flag and an expert behind every Act.
 
 ## What we check: what's behind the name
 
@@ -47,21 +84,20 @@ We rank every source by reliability, so a planted or paid story doesn't sink a g
 - **Programmes that vet applicants.** You run a certification or membership scheme. Check every applicant for corruption, child labour, political exposure and bad press before they carry your name.
 - **Law firms running client sanctions checks.** You run sanctions and export control checks for your clients. Get every counterparty investigated, with a source behind each finding your team can verify before advice goes out.
 
-## Why Van Wien: built for compliance teams, not banks
+## The team
 
-Trade compliance experts in Vienna and an AI engineering team in the Netherlands.
-
-- **An expert behind every red.** A trade compliance expert checks every red flag and recommends what to do next.
-- **A source for every flag.** Every finding links to where it came from. Nothing you have to take on trust.
-- **Priced per name.** You pay for the names you check, not a bank-sized licence. So you can check every partner.
+Trade compliance experts in Vienna. An AI engineering team in the Netherlands. [Meet the team](https://vanwien.com/about/index.md).
 
 ## FAQ
 
 **Can we trust AI with this?**
-Every flag links to its source, so you can check it yourself. A trade compliance expert reviews every red before it reaches you, and your team makes the final call.
+Every flag links to its source, so you can check it yourself. A trade compliance expert reviews every Act before it reaches you, and your team makes the final call.
 
 **We already have a sanctions screening tool.**
-Keep it. It tells you whether a name is on a list. We tell you what sits behind the names that aren't: the owners, their connections and what the local press says.
+Keep it. It tells you whether a name is on a list. We tell you what sits behind the names that aren't: the owners, their connections, the timing and what the local press says.
+
+**What do Act, Review and Clear mean?**
+Clear: nothing found that matters for your risk appetite. Review: something worth a closer look, with the source attached. Act: a serious finding, reviewed by a trade compliance expert, that you should deal with before you sign, ship or renew.
 
 **How do we start?**
 Send us 10 of your partners: a few you cleared, a few you rejected and one you investigated in depth. We run them and show you our results next to what you already know.

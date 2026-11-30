@@ -1,16 +1,19 @@
 # Van Wien Intelligence
 
-> Reputation risk management. Van Wien Intelligence helps companies know, understand and minimise the risk their business partners bring to their reputation. A customer uploads a list of names (dealers, agents, customers, suppliers or applicants). The AI platform runs OSINT, adverse media and ultimate beneficial owner (UBO) checks on each one, and every name comes back green, yellow or red based on the customer's risk appetite. Every flag links to its source, and a trade compliance expert reviews every red. Tagline: "Know who's behind the name."
+> Reputation risk management. Van Wien Intelligence helps companies know, understand and minimise the risk their business partners bring to their reputation: consultant-level context at screening-level cost. A customer uploads a list of names (dealers, agents, customers, suppliers or applicants). The AI platform runs OSINT, adverse media and ultimate beneficial owner (UBO) checks on each one and gives facts and context tailored to the customer's risk appetite: every partner comes back Act, Review or Clear. Every flag links to its source, and a trade compliance expert reviews every Act. Tagline: "Know, understand and minimise your risk."
 
 Key facts:
 
 - What it is: reputation and third-party risk management, using OSINT (open-source intelligence: public sources like news and registries), adverse media screening and ownership checks up to the ultimate beneficial owner (UBO).
-- The problem: one bad partner can cost a company its good name. Sanctions lists only check the name; the damage comes from what sits behind it: who owns the partner, who they're connected to, what the local press says. A proper manual background check costs about €1,000 and a working day per partner, so most companies only check their biggest partners.
-- How it works: (1) Know: upload a partner list; the platform builds a web of the people and companies behind each name, traces who really owns them, and investigates each one in open sources, in the local language. (2) Understand: every name comes back green, yellow or red against the customer's risk appetite; every flag links to its source; a trade compliance expert reviews every red. (3) Minimise: decide who to sign, question or drop, and export a file that holds up with an auditor, a bank or a regulator.
+- The problem: one bad partner can cost a company its good name. Sanctions lists only check the name; the risk sits behind it: who owns the partner, who they're connected to, when they were set up, what the local press says. A company has three options today: screening only (the risk stays unseen), investigating itself (hours per partner, doesn't scale) or hiring a consultant (about €1,000 and a working day per partner). So most companies only check their biggest partners.
+- Example used on the site (illustrative): Henk runs export control with 1,000 partners. His screening tool clears an Istanbul dealer. A consultant's report finds the dealer was founded in March 2022 as sanctions came in, its owner traces to a sanctioned firm, and the owner is linked to a re-export case.
+- How it works: (1) Know: upload a partner list; the platform builds a web of the people and companies behind each name, traces who really owns them, and investigates each one in open sources, in the local language. (2) Understand: every partner comes back Act, Review or Clear against the customer's risk appetite; every flag links to its source; a trade compliance expert reviews every Act. (3) Minimise: decide who to sign, question or drop, and export a file that holds up with an auditor, a bank or a regulator.
+- Results: Clear (nothing found that matters for the customer's risk appetite), Review (worth a closer look, source attached), Act (a serious finding, expert-reviewed, to deal with before signing, shipping or renewing).
 - What is checked: adverse media (corruption, fraud, sanctions evasion, crime, labour abuse including child labour), ownership and UBO, sanctions and watch lists, local-language press, political exposure, and positive media. Sources are ranked by reliability, so a planted or paid story doesn't sink a good company.
 - Ownership rule: from 10 January 2027, US rules again treat a company that is 50% or more owned by sanctioned parties as sanctioned itself.
 - Who it is for: exporters with dealer, agent and distributor networks; certification or membership programmes that vet applicants for corruption, child labour, political exposure and bad press; and law firms that run sanctions and export control checks for their clients.
-- Why Van Wien: an expert behind every red; a source for every flag; priced per name checked, not a bank-sized licence. Prices are not published.
+- Why Van Wien: beyond the name (ownership, media, network and timing); built to scale (every partner, priced per name checked, not a bank-sized licence); tailored risk (evidence-backed, auditable output, a source for every flag and an expert behind every Act). Prices are not published.
+- Compared with alternatives: screening databases are fast and cheap but shallow; in-house research is slow and doesn't scale; consultants go deep but are slow and cost €1,000+ per partner; Van Wien goes deep, fast, at low cost.
 - Works alongside existing sanctions screening tools: those check whether a name is on a list; Van Wien checks what sits behind the names that aren't.
 - Team: trade compliance experts in Vienna, Austria, and an AI engineering team in the Netherlands.
 - How to start: a benchmark on 10 of the customer's own partners (some cleared, some rejected, one investigated in depth), compared with what they already know.
@@ -19,7 +22,7 @@ Key facts:
 
 ## Pages
 
-- [Home](https://vanwien.com/index.md): the problem, how it works, what we check, who it's for, why Van Wien, FAQ and contact
+- [Home](https://vanwien.com/index.md): the problem (Henk's example), how it works, why Van Wien, what we check, who it's for, FAQ and contact
 - [About us](https://vanwien.com/about/index.md): mission and the team
 
 ## Optional

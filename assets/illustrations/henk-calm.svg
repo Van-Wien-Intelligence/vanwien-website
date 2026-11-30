@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" fill="none" stroke="#F3F4F1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Henk, calm, at a clear desk. His screen shows one partner to act on, one to review and the rest clear. -->
+  <path d="M24 322H456"/>
+
+  <!-- monitor -->
+  <path d="M332 200V184M310 200H354"/>
+  <rect x="228" y="62" width="208" height="122" rx="6" fill="#FAFAF7"/>
+  <rect x="229.5" y="63.5" width="205" height="20" rx="4" fill="#0E1730" stroke="none"/>
+  <path d="M240 72l3 4 6-7" stroke="#5EC4AE" stroke-width="2.2"/>
+  <path d="M256 73h54" stroke="#F3F4F1" stroke-width="2.6"/>
+
+  <rect x="236" y="90" width="192" height="15" rx="2" fill="#FBE3DC" stroke="none"/>
+  <circle cx="246" cy="97.5" r="4" fill="#E8836B" stroke="none"/>
+  <path d="M256 97.5h70" stroke="#141F3D" stroke-width="2.6"/>
+  <path d="M398 97.5h20" stroke="#AF2400" stroke-width="3"/>
+
+  <circle cx="246" cy="116" r="4" fill="#E8B44B" stroke="none"/>
+  <path d="M256 116h80" stroke="#141F3D" stroke-width="2.6"/>
+  <path d="M388 116h30" stroke="#8A5A00" stroke-width="3"/>
+
+  <circle cx="246" cy="134" r="4" fill="#5EC4AE" stroke="none"/>
+  <path d="M256 134h60" stroke="#141F3D" stroke-width="2.6"/>
+  <path d="M396 134h22" stroke="#006B58" stroke-width="3"/>
+
+  <circle cx="246" cy="152" r="4" fill="#5EC4AE" stroke="none"/>
+  <path d="M256 152h74" stroke="#141F3D" stroke-width="2.6"/>
+  <path d="M396 152h22" stroke="#006B58" stroke-width="3"/>
+
+  <circle cx="246" cy="170" r="4" fill="#5EC4AE" stroke="none"/>
+  <path d="M256 170h64" stroke="#141F3D" stroke-width="2.6"/>
+  <path d="M396 170h22" stroke="#006B58" stroke-width="3"/>
+
+  <!-- desk -->
+  <rect x="140" y="200" width="320" height="10" rx="2" fill="#141F3D"/>
+  <path d="M212 210V322M432 210V322"/>
+
+  <!-- chair -->
+  <path d="M84 168V322M84 222H140M136 222V322"/>
+
+  <!-- Henk -->
+  <circle cx="112" cy="120" r="23" fill="#141F3D"/>
+  <circle cx="105" cy="116" r="2" fill="#F3F4F1"/>
+  <circle cx="120" cy="116" r="2" fill="#F3F4F1"/>
+  <path d="M103 127Q112 135 121 127"/>
+  <path d="M112 143V222"/>
+  <path d="M112 166L146 186L176 192"/>
+  <path d="M112 222H160V304H176"/>
+</svg>

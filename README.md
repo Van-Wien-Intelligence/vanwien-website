@@ -9,10 +9,11 @@ The website of Van Wien Intelligence. Plain static HTML and CSS with no build st
 | `index.html` | Homepage |
 | `about/index.html` | About us and the team |
 | `404.html` | Page-not-found |
-| `assets/site.css` | All styles. Colour and type tokens are at the top. |
-| `assets/site.js` | Smoke and oak textures, mobile menu, scroll fade-ins. The site reads fine without it. |
-| `assets/fonts/` | Self-hosted fonts (Instrument Serif for headlines, Inter for text and labels, Sora for the logo wordmark; the IBM Plex Mono files are no longer used). No Google Fonts calls, which keeps the site GDPR-friendly. |
-| `assets/logo-mark.svg`, `assets/logo-mark-reversed.svg`, `favicon.svg` | Logo D1 (linked check), for light and navy backgrounds |
+| `assets/site.css` | All styles, following the 3-minute pitch deck (ink navy, mint, paper and blush). Colour and type tokens are at the top; each section picks a palette with `.on-paper`, `.on-blush`, `.on-deep` or `.on-mint`. |
+| `assets/site.js` | Constellation texture in the hero, mobile menu, scroll fade-ins. The site reads fine without it. |
+| `assets/fonts/` | Self-hosted fonts: Space Grotesk for headlines, Inter for text, labels and the logo wordmark. No Google Fonts calls, which keeps the site GDPR-friendly. |
+| `assets/illustrations/` | Line-drawn Henk scenes for the homepage story (buried in checks, the consultant's report, calm with Van Wien) |
+| `assets/logo-mark.svg`, `assets/logo-mark-reversed.svg`, `favicon.svg` | Logo: the linked mint check on an ink tile, as in the deck |
 | `llms.txt`, `index.md`, `about/index.md` | Plain-text versions for AI assistants. **Update these when the page copy changes.** |
 | `robots.txt`, `sitemap.xml` | Search and AI crawler access |
 | `CNAME` | Tells GitHub Pages the custom domain is `vanwien.com` |
